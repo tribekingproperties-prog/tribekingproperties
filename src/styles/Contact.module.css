@@ -1,0 +1,191 @@
+.contactSection { background: var(--black); }
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 72px;
+  align-items: start;
+}
+
+.infoCol {}
+
+.contactCards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 32px 0;
+}
+
+.contactCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: var(--dark);
+  border: 1px solid rgba(201,168,76,0.12);
+  padding: 20px 22px;
+  transition: all 0.3s ease;
+  color: inherit;
+}
+
+a.contactCard:hover {
+  border-color: rgba(201,168,76,0.4);
+  transform: translateX(4px);
+}
+
+.contactCardIcon {
+  width: 44px;
+  height: 44px;
+  background: rgba(201,168,76,0.1);
+  border: 1px solid rgba(201,168,76,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--gold);
+}
+
+.contactCard strong {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.contactCard span {
+  font-size: 0.9rem;
+  color: var(--light-gray);
+  line-height: 1.5;
+}
+
+.mapEmbed {
+  border: 1px solid rgba(201,168,76,0.15);
+  overflow: hidden;
+  filter: grayscale(30%) contrast(1.1);
+}
+
+/* FORM */
+.formCol {
+  background: var(--dark);
+  border: 1px solid rgba(201,168,76,0.15);
+  padding: 48px 44px;
+}
+
+.formTitle {
+  font-size: 1.6rem;
+  color: var(--white);
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(201,168,76,0.15);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.submitBtn {
+  width: 100%;
+  justify-content: center;
+  padding: 18px;
+  font-size: 1rem;
+  margin-top: 8px;
+}
+
+.submitBtn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.formNote {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--gray);
+  margin-top: 14px;
+}
+
+.formNote a { color: var(--gold); }
+
+/* SMS Consent Checkboxes */
+.checkboxGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: rgba(201, 168, 76, 0.04);
+  border: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+.checkboxLabel:hover {
+  color: var(--light-gray);
+}
+
+.checkbox {
+  flex-shrink: 0;
+  margin-top: 3px;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--gold);
+  cursor: pointer;
+}
+
+/* SUCCESS */
+.successCard {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.successIcon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+  color: var(--black);
+  font-size: 2rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 28px;
+}
+
+.successCard h2 {
+  font-size: 2rem;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.successCard p {
+  color: var(--gray);
+  margin-bottom: 12px;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.successCard a { color: var(--gold); }
+
+@media (max-width: 900px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+@media (max-width: 600px) {
+  .formCol { padding: 28px 20px; }
+  .formRow { grid-template-columns: 1fr; }
+}

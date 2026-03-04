@@ -1,0 +1,530 @@
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 80px;
+  overflow: hidden;
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.heroBgImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    rgba(10, 10, 10, 0.92) 0%,
+    rgba(10, 10, 10, 0.75) 55%,
+    rgba(10, 10, 10, 0.4) 100%
+  );
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 60px;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.heroText {}
+
+.heroTitle {
+  font-size: clamp(3rem, 6vw, 5rem);
+  color: var(--white);
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+
+.heroTitle em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.heroSubtitle {
+  font-size: 1.15rem;
+  color: rgba(250, 250, 250, 0.75);
+  line-height: 1.8;
+  margin-bottom: 36px;
+  max-width: 480px;
+}
+
+.heroCtas {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.statsBar {
+  position: relative;
+  z-index: 1;
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(201, 168, 76, 0.2);
+  padding: 28px 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.stat span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--gray);
+  letter-spacing: 0.08em;
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+/* Hero Form Card */
+.heroFormCard {
+  background: var(--dark);
+  border: 1px solid rgba(201, 168, 76, 0.25);
+  padding: 40px 36px;
+  box-shadow: 0 32px 80px rgba(0,0,0,0.6);
+}
+
+.heroFormHeader {
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+.heroFormHeader h2 {
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+
+.heroFormHeader p {
+  font-size: 0.8rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.heroForm {}
+
+.heroFormBtn {
+  width: 100%;
+  justify-content: center;
+  padding: 16px;
+  font-size: 0.9rem;
+}
+
+.heroFormDisclaimer {
+  font-size: 0.75rem;
+  color: var(--gray);
+  text-align: center;
+  margin-top: 12px;
+}
+
+.heroFormDisclaimer a {
+  color: var(--gold);
+}
+
+/* HOW IT WORKS */
+.howItWorks {
+  background: var(--dark);
+  border-top: 1px solid rgba(201, 168, 76, 0.1);
+  border-bottom: 1px solid rgba(201, 168, 76, 0.1);
+}
+
+.sectionHeader {
+  max-width: 600px;
+  margin-bottom: 64px;
+}
+
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  position: relative;
+}
+
+.stepCard {
+  background: var(--dark-2);
+  border: 1px solid rgba(201, 168, 76, 0.1);
+  padding: 36px 28px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.stepCard:hover {
+  border-color: rgba(201, 168, 76, 0.4);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.stepNum {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: rgba(201, 168, 76, 0.15);
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.stepTitle {
+  font-size: 1.15rem;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.stepDesc {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.7;
+}
+
+.stepArrow {
+  position: absolute;
+  top: 50%;
+  right: -16px;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  color: var(--gold);
+  z-index: 1;
+}
+
+.howCta {
+  text-align: center;
+  margin-top: 52px;
+}
+
+/* WHY US */
+.whyUs {
+  background: var(--black);
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.whyLeft {}
+
+.comparisonTable {
+  margin-top: 32px;
+  border: 1px solid rgba(201, 168, 76, 0.15);
+  overflow: hidden;
+}
+
+.compHeaderRow {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1.5fr;
+  padding: 10px 20px;
+  background: rgba(201, 168, 76, 0.08);
+  border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+.compHeaderRow span:nth-child(2) {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gray);
+  text-align: center;
+}
+
+.compHeaderRow span:nth-child(3) {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-align: center;
+}
+
+.compRow {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1.5fr;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.08);
+  font-size: 0.9rem;
+  align-items: center;
+}
+
+.compRow:last-of-type {
+  border-bottom: none;
+}
+
+.compRow span:first-child {
+  color: var(--light-gray);
+}
+
+.bad {
+  color: #E05050 !important;
+  text-align: center;
+  font-weight: 600;
+}
+
+.good {
+  color: var(--gold) !important;
+  text-align: center;
+  font-weight: 700;
+}
+
+.whyRight {}
+
+.reasonsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.reasonCard {
+  padding: 24px 20px;
+}
+
+.reasonIcon {
+  font-size: 1.8rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.reasonTitle {
+  font-size: 1rem;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.reasonDesc {
+  font-size: 0.85rem;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+/* PROPERTIES */
+.propertiesSection {
+  background: var(--dark);
+  border-top: 1px solid rgba(201, 168, 76, 0.1);
+}
+
+.propGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.propCard {
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.propCard:hover {
+  transform: translateY(-6px);
+}
+
+.propImgWrap {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+}
+
+.propImgWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.propCard:hover .propImgWrap img {
+  transform: scale(1.05);
+}
+
+.propOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,10,10,0.9) 0%, transparent 50%);
+}
+
+.propInfo {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px;
+}
+
+.propInfo h3 {
+  font-size: 1.2rem;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+
+.propInfo p {
+  font-size: 0.85rem;
+  color: var(--gold);
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  background: var(--black);
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonialCard {
+  padding: 36px 30px;
+}
+
+.stars {
+  color: var(--gold);
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.testimonialQuote {
+  font-size: 0.95rem;
+  color: var(--light-gray);
+  line-height: 1.8;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.testimonialAuthor {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.85rem;
+}
+
+.testimonialAuthor span:first-child {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.testimonialAuthor span:last-child {
+  color: var(--gray);
+}
+
+/* CTA BANNER */
+.ctaBanner {
+  background: linear-gradient(135deg, var(--dark-2) 0%, var(--dark) 100%);
+  border-top: 1px solid rgba(201, 168, 76, 0.2);
+  border-bottom: 1px solid rgba(201, 168, 76, 0.2);
+  padding: 80px 0;
+}
+
+.ctaContent {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.ctaTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.ctaDesc {
+  font-size: 1.1rem;
+  color: var(--gray);
+  margin-bottom: 40px;
+}
+
+.ctaBtns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.ctaPhone {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--white);
+  transition: color 0.3s ease;
+}
+
+.ctaPhone:hover { color: var(--gold); }
+
+.ctaPhone svg {
+  color: var(--gold);
+}
+
+.ctaPhone small {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--gray);
+  letter-spacing: 0.08em;
+}
+
+.ctaPhone strong {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .heroContent {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .heroCard {
+    max-width: 500px;
+  }
+  .whyGrid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .stepsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .stepArrow { display: none; }
+}
+
+@media (max-width: 768px) {
+  .heroTitle { font-size: clamp(2.2rem, 8vw, 3.5rem); }
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .propGrid { grid-template-columns: 1fr; }
+  .testimonialGrid { grid-template-columns: 1fr; }
+  .reasonsGrid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 500px) {
+  .stepsGrid { grid-template-columns: 1fr; }
+}
