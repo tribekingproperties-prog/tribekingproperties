@@ -84,8 +84,8 @@ const reasons = [
   },
   {
     icon: "⚡",
-    title: "Close in 7 Days",
-    desc: "We can close as fast as 7 days, or whenever is convenient for you.",
+    title: "Close in 30 days",
+    desc: "We can close as fast as 30 days, or whenever is convenient for you.",
   },
   {
     icon: "🔨",
@@ -206,7 +206,7 @@ export default function Home() {
               {[
                 ["500+", "Houses Purchased"],
                 ["24hrs", "Average Offer Time"],
-                ["7 Days", "Fastest Close"],
+                ["30 days", "Fastest Close"],
                 ["50 States", "We Buy Nationwide"],
               ].map(([num, label]) => (
                 <div key={label} className={styles.stat}>
@@ -285,7 +285,7 @@ export default function Home() {
                 <div className={styles.compRow}>
                   <span>Closing Time</span>
                   <span className={styles.bad}>60-90 days</span>
-                  <span className={styles.good}>7 days</span>
+                  <span className={styles.good}>30 days</span>
                 </div>
                 <div className={styles.compRow}>
                   <span>Fees/Commissions</span>
@@ -350,12 +350,12 @@ export default function Home() {
           <div className={styles.propGrid}>
             {[
               {
-                img: UNSPLASH_HOUSES[1],
+                img: UNSPLASH_HOUSES[2],
                 label: "Single Family Homes",
                 desc: "Any condition, any neighborhood",
               },
               {
-                img: UNSPLASH_HOUSES[2],
+                img: UNSPLASH_HOUSES[1],
                 label: "Multi-Family Properties",
                 desc: "Duplexes, triplexes, and more",
               },
