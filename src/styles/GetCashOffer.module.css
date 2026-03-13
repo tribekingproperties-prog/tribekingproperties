@@ -37,7 +37,7 @@
   margin-top: 3px;
   width: 17px;
   height: 17px;
-  accent-color: var(--gold);
+  accent-color: #e2c98a;
   cursor: pointer;
 }
 
@@ -62,7 +62,7 @@
 
 .heroTitle {
   font-size: clamp(2.5rem, 5vw, 4.5rem);
-  color: var(--gold);
+  color: #a8843e;
   margin-bottom: 16px;
   line-height: 1.1;
 }
@@ -221,7 +221,7 @@
 
 .howSubtitle {
   font-size: 1.05rem;
-  color: var(--gold);
+  color: #e2c98a;
   font-weight: 500;
 }
 
@@ -247,7 +247,7 @@
   font-family: var(--font-display);
   font-size: 3.5rem;
   font-weight: 900;
-  color: var(--gold);
+  color: #e2c98a;
   opacity: 0.3;
   line-height: 1;
   margin-bottom: 16px;
@@ -259,7 +259,7 @@
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: #e2c98a;
   margin-bottom: 14px;
 }
 
@@ -312,7 +312,7 @@
 .whyCard {
   background: rgba(250, 250, 250, 0.95);
   padding: 36px 32px;
-  border-top: 4px solid var(--gold);
+  border-top: 4px solid #e2c98a;
 }
 
 .whyCardTitle {
@@ -391,7 +391,7 @@
 .callBox a {
   font-family: var(--font-display);
   font-size: 1.3rem;
-  color: var(--gold);
+  color: #e2c98a;
   font-weight: 700;
 }
 
@@ -427,7 +427,7 @@
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: #e2c98a;
   margin-bottom: 20px;
 }
 
@@ -465,7 +465,7 @@
 }
 
 .formDisclaimer a {
-  color: var(--gold);
+  color: #e2c98a;
 }
 
 /* SUCCESS */

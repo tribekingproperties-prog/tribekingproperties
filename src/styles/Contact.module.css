@@ -1,4 +1,6 @@
-.contactSection { background: var(--black); }
+.contactSection {
+  background: var(--black);
+}
 
 .contactGrid {
   display: grid;
@@ -7,7 +9,8 @@
   align-items: start;
 }
 
-.infoCol {}
+.infoCol {
+}
 
 .contactCards {
   display: flex;
@@ -21,27 +24,27 @@
   align-items: flex-start;
   gap: 16px;
   background: var(--dark);
-  border: 1px solid rgba(201,168,76,0.12);
+  border: 1px solid rgba(201, 168, 76, 0.12);
   padding: 20px 22px;
   transition: all 0.3s ease;
   color: inherit;
 }
 
 a.contactCard:hover {
-  border-color: rgba(201,168,76,0.4);
+  border-color: rgba(201, 168, 76, 0.4);
   transform: translateX(4px);
 }
 
 .contactCardIcon {
   width: 44px;
   height: 44px;
-  background: rgba(201,168,76,0.1);
-  border: 1px solid rgba(201,168,76,0.2);
+  background: rgba(201, 168, 76, 0.1);
+  border: 1px solid rgba(201, 168, 76, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  color: var(--gold);
+  color: #e2c98a;
 }
 
 .contactCard strong {
@@ -50,7 +53,7 @@ a.contactCard:hover {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: #e2c98a;
   margin-bottom: 4px;
 }
 
@@ -61,7 +64,7 @@ a.contactCard:hover {
 }
 
 .mapEmbed {
-  border: 1px solid rgba(201,168,76,0.15);
+  border: 1px solid rgba(201, 168, 76, 0.15);
   overflow: hidden;
   filter: grayscale(30%) contrast(1.1);
 }
@@ -69,7 +72,7 @@ a.contactCard:hover {
 /* FORM */
 .formCol {
   background: var(--dark);
-  border: 1px solid rgba(201,168,76,0.15);
+  border: 1px solid rgba(201, 168, 76, 0.15);
   padding: 48px 44px;
 }
 
@@ -78,7 +81,7 @@ a.contactCard:hover {
   color: var(--white);
   margin-bottom: 32px;
   padding-bottom: 20px;
-  border-bottom: 1px solid rgba(201,168,76,0.15);
+  border-bottom: 1px solid rgba(201, 168, 76, 0.15);
 }
 
 .formRow {
@@ -107,7 +110,9 @@ a.contactCard:hover {
   margin-top: 14px;
 }
 
-.formNote a { color: var(--gold); }
+.formNote a {
+  color: #e2c98a;
+}
 
 /* SMS Consent Checkboxes */
 .checkboxGroup {
@@ -139,7 +144,7 @@ a.contactCard:hover {
   margin-top: 3px;
   width: 17px;
   height: 17px;
-  accent-color: var(--gold);
+  accent-color: #e2c98a;
   cursor: pointer;
 }
 
@@ -176,7 +181,9 @@ a.contactCard:hover {
   line-height: 1.7;
 }
 
-.successCard a { color: var(--gold); }
+.successCard a {
+  color: #e2c98a;
+}
 
 @media (max-width: 900px) {
   .contactGrid {
@@ -186,6 +193,10 @@ a.contactCard:hover {
 }
 
 @media (max-width: 600px) {
-  .formCol { padding: 28px 20px; }
-  .formRow { grid-template-columns: 1fr; }
+  .formCol {
+    padding: 28px 20px;
+  }
+  .formRow {
+    grid-template-columns: 1fr;
+  }
 }

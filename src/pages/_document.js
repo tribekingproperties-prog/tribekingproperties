@@ -11,7 +11,7 @@ export default function Document() {
           href="https://fonts.gstatic.com"
           crossOrigin="anonymous"
         />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.png" />
         <link
           href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,700&family=Jost:wght@300;400;500;600;700&display=swap"
           rel="stylesheet"
@@ -28,7 +28,7 @@ export default function Document() {
         <meta name="msapplication-TileColor" content="#0A0A0A" />
 
         {/* Favicons */}
-        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/favicon.png" sizes="any" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
         {/* Google Tag Manager (replace GTM-XXXXXXX with actual ID when live) */}

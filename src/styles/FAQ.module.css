@@ -1,4 +1,6 @@
-.faqSection { background: var(--black); }
+.faqSection {
+  background: var(--black);
+}
 
 .faqLayout {
   display: grid;
@@ -45,11 +47,11 @@
 }
 
 .faqQuestion:hover {
-  color: var(--gold);
+  color: #e2c98a;
 }
 
 .open .faqQuestion {
-  color: var(--gold);
+  color: #e2c98a;
 }
 
 .faqIcon {
@@ -61,16 +63,16 @@
   align-items: center;
   justify-content: center;
   font-size: 1.2rem;
-  color: var(--gold);
+  color: #e2c98a;
   line-height: 1;
   transition: all 0.3s ease;
   margin-top: 2px;
 }
 
 .open .faqIcon {
-  background: var(--gold);
+  background: #e2c98a;
   color: var(--black);
-  border-color: var(--gold);
+  border-color: #e2c98a;
 }
 
 .faqAnswer {
@@ -126,7 +128,9 @@
   transition: color 0.3s ease;
 }
 
-.emailLink:hover { color: var(--gold); }
+.emailLink:hover {
+  color: #e2c98a;
+}
 
 .offerCard {
   border: 1px solid rgba(201, 168, 76, 0.15);
@@ -179,6 +183,10 @@
 }
 
 @media (max-width: 500px) {
-  .faqSidebar { grid-template-columns: 1fr; }
-  .faqQuestion { font-size: 0.95rem; }
+  .faqSidebar {
+    grid-template-columns: 1fr;
+  }
+  .faqQuestion {
+    font-size: 0.95rem;
+  }
 }

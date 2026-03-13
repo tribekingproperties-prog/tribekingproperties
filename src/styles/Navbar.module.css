@@ -15,7 +15,7 @@
   -webkit-backdrop-filter: blur(20px);
   padding: 12px 0;
   border-bottom: 1px solid rgba(201, 168, 76, 0.15);
-  box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
 }
 
 .inner {
@@ -51,20 +51,20 @@
 }
 
 .navLink::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: 4px;
   left: 14px;
   right: 14px;
   height: 1px;
-  background: var(--gold);
+  background: #e2c98a;
   transform: scaleX(0);
   transition: transform 0.3s ease;
 }
 
 .navLink:hover,
 .navLink.active {
-  color: var(--gold);
+  color: #e2c98a;
 }
 
 .navLink:hover::after,
@@ -110,7 +110,7 @@
   position: fixed;
   inset: 0;
   background: var(--black);
-  z-index: 999;
+  z-index: 1100;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -118,6 +118,41 @@
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.4s ease;
+}
+.closeBtn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: border-color 0.25s ease;
+}
+
+.closeBtn:hover {
+  border-color: #e2c98a;
+}
+
+.closeBtn span {
+  position: absolute;
+  width: 18px;
+  height: 1.5px;
+  background: #fff;
+  border-radius: 2px;
+}
+
+.closeBtn span:nth-child(1) {
+  transform: rotate(45deg);
+}
+.closeBtn span:nth-child(2) {
+  transform: rotate(-45deg);
 }
 
 .mobileMenu.mobileOpen {
@@ -148,7 +183,7 @@
 
 .mobileLink:hover,
 .mobileLink.active {
-  color: var(--gold);
+  color: #e2c98a;
 }
 
 .mobileCta {
